@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Lobster Two";
+  src: url("fonts/lobster-two-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
   --background: #000;
