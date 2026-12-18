@@ -2,13 +2,15 @@
   color-scheme: dark;
   --background: #000;
   --on-accent: #10111b;
-  --surface: #1a0129;
+  --surface: #221735;
   --accent: #c8baff;
   --accent-muted: #afa7ea;
   --text: #f5f4fc;
   --muted: #c0c1d4;
-  --line: #3a025b;
-  --strong-line: #520380;
+  --line: #422c6c;
+  --strong-line: #6a599d;
+  --highlight: #8772b7;
+  --plum: #703764;
   --display: "Space Grotesk", system-ui, sans-serif;
   --body: "DM Sans", system-ui, sans-serif;
 }
@@ -83,7 +85,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
   top: 0;
   z-index: 10;
   border-bottom: 1px solid var(--line);
-  background: #11001cf2;
+  background: #161022f2;
   backdrop-filter: blur(14px);
 }
 
@@ -153,8 +155,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 .hero h1 {
   margin-bottom: 1rem;
   color: var(--text);
-  font: 700 clamp(3.5rem, 7.1vw, 6.55rem)/.97 var(--display);
-  letter-spacing: -.07em;
+  font: 400 clamp(3.3rem, 7.15vw, 6.55rem)/1.02 "Lobster Two", cursive;
 }
 
 .hero-lead {
@@ -190,7 +191,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 .button-primary { background: var(--accent); color: #18112b; }
 .button-primary:hover { background: #e2d9ff; }
 .button-outline { background: transparent; color: var(--accent); }
-.button-outline:hover { background: #220135; }
+.button-outline:hover { background: var(--line); }
 
 .hero-portrait {
   overflow: hidden;
@@ -272,7 +273,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 }
 
 .project:target, .project:focus-within, .project:hover {
-  border-color: var(--accent-muted);
+  border-color: var(--highlight);
   box-shadow: 0 8px 24px #0004;
 }
 
@@ -283,7 +284,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #11001c;
+  background: #140e20;
   object-fit: contain;
 }
 
@@ -311,7 +312,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
   aspect-ratio: 2 / 1;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: radial-gradient(ellipse at 50% 56%, #220135, #11001c 75%);
+  background: radial-gradient(ellipse at 50% 56%, color-mix(in srgb, var(--plum) 50%, transparent), #161022 78%);
 }
 
 .canva { padding-block: 2.5rem; }
@@ -334,12 +335,12 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 }
 
 .canva-samples a:hover { border-color: var(--accent-muted); }
-.canva-samples img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; background: #11001c; }
+.canva-samples img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; background: #140e20; }
 .canva-samples a > span { display: flex; justify-content: space-between; gap: .25rem; padding: .55rem .7rem; }
 
 .canva-samples figcaption { margin-top: .55rem; color: var(--muted); font-size: .84rem; }
 
-.site-footer { border-top: 1px solid var(--line); background: #11001c; }
+.site-footer { border-top: 1px solid var(--line); background: #140e20; }
 
 .footer-inner {
   display: flex;
