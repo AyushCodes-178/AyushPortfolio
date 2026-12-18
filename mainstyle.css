@@ -1,12 +1,14 @@
 :root {
   color-scheme: dark;
-  --background: #10111b;
-  --surface: #181a29;
+  --background: #000;
+  --on-accent: #10111b;
+  --surface: #1a0129;
   --accent: #c8baff;
   --accent-muted: #afa7ea;
   --text: #f5f4fc;
   --muted: #c0c1d4;
-  --line: #30334c;
+  --line: #3a025b;
+  --strong-line: #520380;
   --display: "Space Grotesk", system-ui, sans-serif;
   --body: "DM Sans", system-ui, sans-serif;
 }
@@ -23,6 +25,17 @@ body {
   background: var(--background);
   color: var(--text);
   font: 1rem/1.65 var(--body);
+  isolation: isolate;
+}
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: url("media/ruins-wallpaper.webp") center / cover no-repeat;
+  opacity: .11;
+  pointer-events: none;
+  content: "";
 }
 
 a { color: inherit; }
@@ -59,7 +72,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
   z-index: 20;
   padding: .6rem 1rem;
   background: var(--accent);
-  color: var(--background);
+  color: var(--on-accent);
   transform: translateY(-150%);
 }
 
@@ -70,7 +83,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
   top: 0;
   z-index: 10;
   border-bottom: 1px solid var(--line);
-  background: #10111bf2;
+  background: #11001cf2;
   backdrop-filter: blur(14px);
 }
 
@@ -111,22 +124,11 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 }
 
 .hero {
-  position: relative;
-  isolation: isolate;
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, .9fr);
   align-items: center;
   gap: clamp(2rem, 6vw, 6rem);
   padding-block: clamp(3rem, 6vw, 5.65rem);
-}
-
-.hero::before {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background: radial-gradient(ellipse at 81% 50%, #5b55be37, transparent 60%);
-  content: "";
-  pointer-events: none;
 }
 
 .eyebrow {
@@ -188,11 +190,11 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 .button-primary { background: var(--accent); color: #18112b; }
 .button-primary:hover { background: #e2d9ff; }
 .button-outline { background: transparent; color: var(--accent); }
-.button-outline:hover { background: #c8baff12; }
+.button-outline:hover { background: #220135; }
 
 .hero-portrait {
   overflow: hidden;
-  border: 1px solid #555982;
+  border: 1px solid var(--strong-line);
   border-radius: 12px;
   background: var(--surface);
 }
@@ -222,7 +224,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 
 .guide-options button {
   padding: .45rem .7rem;
-  border: 1px solid #65638e;
+  border: 1px solid var(--strong-line);
   border-radius: 4px;
   background: transparent;
   color: var(--accent);
@@ -232,7 +234,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 
 .guide-options button:hover, .guide-options button[aria-pressed="true"] {
   background: var(--accent);
-  color: var(--background);
+  color: var(--on-accent);
 }
 
 .guide-result ul { display: grid; gap: .7rem; margin: 0; padding: 0; list-style: none; }
@@ -281,7 +283,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #0a0b14;
+  background: #11001c;
   object-fit: contain;
 }
 
@@ -309,7 +311,7 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
   aspect-ratio: 2 / 1;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: radial-gradient(ellipse at 50% 56%, #242543, #151623 75%);
+  background: radial-gradient(ellipse at 50% 56%, #220135, #11001c 75%);
 }
 
 .canva { padding-block: 2.5rem; }
@@ -332,12 +334,12 @@ h3 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
 }
 
 .canva-samples a:hover { border-color: var(--accent-muted); }
-.canva-samples img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; background: #0d0e18; }
+.canva-samples img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; background: #11001c; }
 .canva-samples a > span { display: flex; justify-content: space-between; gap: .25rem; padding: .55rem .7rem; }
 
 .canva-samples figcaption { margin-top: .55rem; color: var(--muted); font-size: .84rem; }
 
-.site-footer { border-top: 1px solid var(--line); background: #0d0e18; }
+.site-footer { border-top: 1px solid var(--line); background: #11001c; }
 
 .footer-inner {
   display: flex;
