@@ -1,85 +1,176 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AYUSH SHUKLA</title>
-    <link rel="stylesheet" href="mainstyle.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster+Two&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1212">
+  <meta name="description" content="Ayush Shukla’s game design portfolio, featuring Unreal Engine environments, game visuals and VR projects.">
+  <title>Ayush Shukla | Game Designer</title>
+  <link rel="icon" href="aslogo2.jpeg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lobster+Two:ital,wght@1,700&display=swap">
+  <link rel="stylesheet" href="mainstyle.css">
+  <script src="portfolio.js" defer></script>
 </head>
 <body>
-<header>
-    <div id="navbar">
-        <div class="left">
-        <img src="aslogo2.jpeg" height="50px">
-        <a id="about" href="index.html">HOME PAGE</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell navigation" aria-label="Main navigation">
+      <a class="brand" href="#top"><img src="aslogo2.jpeg" alt="" width="42" height="42"> Ayush Shukla</a>
+      <div class="nav-links">
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Game designer · Unreal Engine</p>
+        <h1 id="hero-title">Ayush Shukla</h1>
+        <p class="hero-lead">I design game environments and visuals.</p>
+        <p>I bring an artist’s eye to Unreal Engine projects, from sculpting terrain and designing architecture to shaping how a world feels in play.</p>
+        <div class="actions">
+          <a class="button button-gold" href="#games">Explore my games <span aria-hidden="true">↓</span></a>
+          <button class="button button-outline" id="guide-toggle" type="button" aria-controls="portfolio-guide" aria-expanded="false" hidden><span aria-hidden="true">✦</span> Portfolio guide</button>
         </div>
-        <div id="right">
-         <a id="proj" href="projects.html">PROJECTS</a>
-         
-         </div>
-    </div>
-</header>
-<main>
-    <div id="frontpage">
-        <p id="ayush" >Hi, I'm Ayush Shukla </p>
-        <p id="quote">Inspired by Leonardo da Vinci:<BR><I>
-Study the science of art. Study the art of science. Learn how to see.
-Realize that everything connects to everything else.</I></p>
-    </div>
-    <div id="boutme">
-     <img src="aslogo2.jpeg" height="300px">   
-     <h3>About Me</h3>
-    <h5>Computer Science Engineer | Unreal Engine Game Developer | Data Science Enthusiast | Artist</h5>
-    <p>I have strong design and artistic skills, with a focus on creating immersive visuals and appealing environments. I possess knowledge of game development using Unreal Engine, particularly in environment design, where I aim to enhance the visual quality of games. My creative experience also includes using Canva to design professional presentations and posters for college events. Alongside my design background, I am a data science enthusiast, currently building my foundation in machine learning and data analysis to develop analytical skills and explore technology-driven problem solving</p>
-    <br>
-    <h4>TECH STACKS<br><br>
-        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/1920px-C_Programming_Language.svg.png" height="60" alt="C language">
-        <img src="https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg" height="70" alt="Java Language">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/3840px-Python-logo-notext.svg.png" height="60" alt="Python Language">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/3840px-NumPy_logo_2020.svg.png" height="60" alt="Numpy">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pandas_logo.svg/1280px-Pandas_logo.svg.png" height="60" alt="Pandas">
-        <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/matplotlib-h2jtl7k3lnduptin06xi4g.png/matplotlib-2uncl5i1mw8pn8b08msh5.png?_a=DATAiZiuZAA0" height="70" alt="Matplotlib">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/MySQL_textlogo.svg/1280px-MySQL_textlogo.svg.png" height="30" alt="MySQL">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/960px-HTML5_logo_and_wordmark.svg.png" height="60" alt="HTML">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/500px-CSS3_logo_and_wordmark.svg.png?_=20160530175649" height="60" alt="CSS">
-        <img src="https://www.citypng.com/public/uploads/preview/unreal-engine-white-logo-png-7017516947713345x5letwbsz.png" height="70" alt="Unreal Engine">
-        <img src="https://www.edigitalagency.com.au/wp-content/uploads/Canva-logo-PNG-large-size.png" height="60" alt="Canva"> -->
-    </h4>
-</div>
+      </div>
+      <figure class="hero-scene" data-tilt>
+        <a href="#iraaya" aria-label="Explore the Iraaya World project">
+          <img src="media/iraaya.jpg" alt="Mountainous terrain and a winding turquoise river in Iraaya World" width="638" height="480" fetchpriority="high">
+          <span class="scene-link" aria-hidden="true">↗</span>
+        </a>
+        <figcaption><span>Iraaya World</span><span>Unreal Engine</span></figcaption>
+      </figure>
+    </section>
 
-<h4 id="project" ><a href="projects.html">My Projects</a></h4>
-</main>
-
-<footer id="contact">
-
-    <div class="left">
-        <h1>GET IN<br>TOUCH</h1>
-    </div>
-
-    <div class="right">
-        <div class="item">
-
-            <h3>Email</h3>
-            <p>ayushshukla.official.178@gmail.com</p>
+    <section class="guide shell" id="portfolio-guide" aria-labelledby="guide-title" hidden>
+      <div>
+        <h2 id="guide-title" tabindex="-1">Portfolio guide</h2>
+        <p>Choose what you’d like to see.</p>
+        <div class="guide-options" aria-label="Project interests">
+          <button type="button" data-guide="environments" aria-pressed="false">Environments</button>
+          <button type="button" data-guide="vr" aria-pressed="false">VR</button>
+          <button type="button" data-guide="gameplay" aria-pressed="false">Game mechanics</button>
         </div>
+      </div>
+      <div class="guide-result" aria-live="polite"></div>
+    </section>
 
-        <div class="item">
-            <h3>GitHub</h3>
-            <p>github.com/AyushCodes-178</p>
+    <section class="section shell" id="games" aria-labelledby="games-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selected projects</p>
+          <h2 id="games-title">Unreal Engine Games</h2>
         </div>
+        <p>Gameplay and environment footage from my projects.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project" id="ah-kin">
+          <div class="project-head">
+            <p class="eyebrow">Group project · 3D arena survival</p>
+            <h3>AH-KIN Arena</h3>
+          </div>
+          <video controls playsinline preload="none" poster="media/ah-kin.jpg" aria-label="AH-KIN Arena gameplay">
+            <source src="media/ah-kin.mp4" type="video/mp4">
+            <a href="media/ah-kin.mp4">Download AH-KIN Arena gameplay</a>
+          </video>
+          <div class="project-copy">
+            <p class="focus">Environment design · Game visuals · Sound effects</p>
+            <p>Set in an ancient, mystical battleground, AH-KIN Arena is a 3D survival game where players dodge incoming hazards and stay alive through quick reflexes and strategic movement.</p>
+            <p><strong>My contribution.</strong> I helped design the arena environment, shape the game’s visuals, and create sound effects to make the battleground feel immersive.</p>
+          </div>
+        </article>
 
-        <div class="item">
-            <h3>LinkedIn</h3>
-            <p>linkedin.com/in/ayush-shukla-686a27318</p>
+        <article class="project" id="purgatory">
+          <div class="project-head">
+            <p class="eyebrow">Group project · Meta Quest VR</p>
+            <h3>Purgatory</h3>
+          </div>
+          <video controls playsinline preload="none" poster="media/purgatory.jpg" aria-label="Purgatory VR gameplay">
+            <source src="media/purgatory.mp4" type="video/mp4">
+            <a href="media/purgatory.mp4">Download Purgatory gameplay</a>
+          </video>
+          <div class="project-copy">
+            <p class="focus">Unreal Engine 5.7 · VR interaction · Moral choices</p>
+            <p>You are the Arbiter, standing on a floating dais between a stairway of light and a burning pit. One by one, souls step out of the great gate. Read what they did, question them, and decide where they go: Heaven or Hell.</p>
+            <p>Each judgment is yours to make. When the line ends, one last soul is waiting.</p>
+          </div>
+        </article>
+
+        <article class="project" id="iraaya">
+          <div class="project-head">
+            <p class="eyebrow">World building · In development</p>
+            <h3>Iraaya World</h3>
+          </div>
+          <video controls playsinline preload="none" poster="media/iraaya.jpg" aria-label="Iraaya World environment footage">
+            <source src="Iraaya%20Project_HB.mp4" type="video/mp4">
+            <a href="Iraaya%20Project_HB.mp4">Download Iraaya World footage</a>
+          </video>
+          <div class="project-copy">
+            <p class="focus">Environment design · Gaea terrain · Architecture</p>
+            <p>Iraaya is a survival game built around an expansive landscape. I sculpted its terrain from scratch in Gaea, then brought it into Unreal Engine to add rivers, forests, and varied terrain.</p>
+            <p>I also designed temples, castles, and settlements to give the world a distinct architectural identity.</p>
+          </div>
+        </article>
+
+        <article class="project" id="maze-runner">
+          <div class="project-head">
+            <p class="eyebrow">Gameplay prototype · Level design</p>
+            <h3>Maze Runner</h3>
+          </div>
+          <video controls playsinline preload="none" poster="media/maze-runner.jpg" aria-label="Maze Runner gameplay">
+            <source src="mazeRUN.mp4" type="video/mp4">
+            <a href="mazeRUN.mp4">Download Maze Runner gameplay</a>
+          </video>
+          <div class="project-copy">
+            <p class="focus">Player movement · Collision · Environment navigation</p>
+            <p>One of my first Unreal Engine projects. I built a playable maze to practice core mechanics, including player movement, collision handling, and navigation through a designed level.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about shell" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About me</p>
+        <h2 id="about-title">How I design worlds</h2>
+      </div>
+      <div>
+        <p>I’m a game designer with a computer science background and a particular interest in environment design and game visuals. Across my Unreal Engine projects, I’ve applied my artistic and technical skills to building terrain, designing architecture, and shaping the atmosphere of playable spaces.</p>
+        <p>I’m especially interested in how a landscape or a landmark can guide the player and make a place feel worth exploring.</p>
+      </div>
+    </section>
+
+    <section class="section canva shell" id="canva" aria-labelledby="canva-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Visual design</p>
+          <h2 id="canva-title">Canva work</h2>
         </div>
+        <p>Selected posters and presentation designs for college events, hackathons, and team projects.</p>
+      </div>
+      <div class="canva-samples">
+        <a href="image.png" aria-label="View full-size poster designs"><img src="image.png" alt="A selection of college event poster designs" width="1526" height="1079" loading="lazy"><span>Posters <span aria-hidden="true">↗</span></span></a>
+        <a href="image4.png" aria-label="View full-size presentation design"><img src="image4.png" alt="A presentation design sample" width="1027" height="573" loading="lazy"><span>Presentations <span aria-hidden="true">↗</span></span></a>
+      </div>
+    </section>
+  </main>
 
-        <h4>OPEN FOR WORK :)</h4>
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-inner">
+      <div>
+        <p class="eyebrow"><span class="status-dot"></span> Open for work</p>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:ayushshukla.official.178@gmail.com">ayushshukla.official.178@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ayush-shukla-686a27318">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/AyushCodes-178">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="back-top" href="#top">Back to top ↑</a>
     </div>
-
-</footer>
+  </footer>
 </body>
 </html>

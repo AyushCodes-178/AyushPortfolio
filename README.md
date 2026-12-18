@@ -1,38 +1,7 @@
-# Personal Portfolio Website
+# Ayush Shukla | Game Design Portfolio
 
-A personal portfolio website built from scratch using HTML and CSS.
+A single-page portfolio featuring Unreal Engine games, environment design, and game visuals. Each game has a playable video followed by its project description. A short Canva gallery and contact details follow the game work.
 
-## Features
+[Open the portfolio on GitHub Pages](https://ayushcodes-178.github.io/AyushPortfolio/)
 
-- Home Page
-  - Introduction and personal profile
-  - Skills and interests
-  - Contact section
-  - Custom UI design
-
-- Projects Page
-  - **Unreal Engine game development** projects
-  - Canva design projects (Posters & PPTs)
-  - Project previews and descriptions
-
-## Technologies Used
-
-- HTML5
-- CSS3
-
-## Learning Journey
-
-This project was created from scratch as part of my web development learning journey. It helped me practice:
-- HTML page structure
-- CSS styling
-- Layout design
-- Responsive web design
-- Portfolio organization
-
-## Live Demo
-
-(https://ayushcodes-178.github.io/AyushPortfolio/)
-
-## Author
-
-Ayush Shukla
+The site uses HTML, CSS, and vanilla JavaScript. To preview it locally, run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`.
