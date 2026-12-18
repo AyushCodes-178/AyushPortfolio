@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e1212">
+  <meta name="theme-color" content="#10111b">
   <meta name="description" content="Ayush Shukla’s game design portfolio, featuring Unreal Engine environments, game visuals and VR projects.">
   <title>Ayush Shukla | Game Designer</title>
   <link rel="icon" href="aslogo2.jpeg">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lobster+Two:ital,wght@1,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="mainstyle.css">
   <script src="portfolio.js" defer></script>
 </head>
@@ -27,22 +27,16 @@
   <main id="main" tabindex="-1">
     <section class="hero shell" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Game designer · Unreal Engine</p>
         <h1 id="hero-title">Ayush Shukla</h1>
-        <p class="hero-lead">I design game environments and visuals.</p>
-        <p>I bring an artist’s eye to Unreal Engine projects, from sculpting terrain and designing architecture to shaping how a world feels in play.</p>
+        <p class="hero-lead">Computer Science Engineer | Unreal Engine Game Developer | Data Science Enthusiast | Artist</p>
         <div class="actions">
-          <a class="button button-gold" href="#games">Explore my games <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="#games">Explore my games <span aria-hidden="true">↓</span></a>
           <button class="button button-outline" id="guide-toggle" type="button" aria-controls="portfolio-guide" aria-expanded="false" hidden><span aria-hidden="true">✦</span> Portfolio guide</button>
         </div>
       </div>
-      <figure class="hero-scene" data-tilt>
-        <a href="#iraaya" aria-label="Explore the Iraaya World project">
-          <img src="media/iraaya.jpg" alt="Mountainous terrain and a winding turquoise river in Iraaya World" width="638" height="480" fetchpriority="high">
-          <span class="scene-link" aria-hidden="true">↗</span>
-        </a>
-        <figcaption><span>Iraaya World</span><span>Unreal Engine</span></figcaption>
-      </figure>
+      <div class="hero-portrait">
+        <img src="media/ayush-shukla.webp" alt="Ayush Shukla outdoors overlooking a mountain valley" width="960" height="1011" fetchpriority="high">
+      </div>
     </section>
 
     <section class="guide shell" id="portfolio-guide" aria-labelledby="guide-title" hidden>
@@ -133,27 +127,27 @@
     </section>
 
     <section class="section about shell" id="about" aria-labelledby="about-title">
-      <div>
-        <p class="eyebrow">About me</p>
-        <h2 id="about-title">How I design worlds</h2>
+      <div class="about-copy">
+        <h2 id="about-title">About me</h2>
+        <p>I bring my design and artistic skills to Unreal Engine game development, with a focus on immersive environments and game visuals. I also use Canva to create posters and presentations for college events and team projects.</p>
+        <p>I’m building a foundation in machine learning and data analysis to strengthen my analytical skills and explore how data can help solve practical problems.</p>
       </div>
-      <div>
-        <p>I’m a game designer with a computer science background and a particular interest in environment design and game visuals. Across my Unreal Engine projects, I’ve applied my artistic and technical skills to building terrain, designing architecture, and shaping the atmosphere of playable spaces.</p>
-        <p>I’m especially interested in how a landscape or a landmark can guide the player and make a place feel worth exploring.</p>
-      </div>
+      <canvas class="terrain" width="640" height="320" aria-hidden="true" hidden></canvas>
     </section>
 
     <section class="section canva shell" id="canva" aria-labelledby="canva-title">
       <div class="section-heading">
-        <div>
-          <p class="eyebrow">Visual design</p>
-          <h2 id="canva-title">Canva work</h2>
-        </div>
-        <p>Selected posters and presentation designs for college events, hackathons, and team projects.</p>
+        <h2 id="canva-title">Canva projects</h2>
       </div>
       <div class="canva-samples">
-        <a href="image.png" aria-label="View full-size poster designs"><img src="image.png" alt="A selection of college event poster designs" width="1526" height="1079" loading="lazy"><span>Posters <span aria-hidden="true">↗</span></span></a>
-        <a href="image4.png" aria-label="View full-size presentation design"><img src="image4.png" alt="A presentation design sample" width="1027" height="573" loading="lazy"><span>Presentations <span aria-hidden="true">↗</span></span></a>
+        <figure>
+          <a href="image.png" aria-label="View full-size poster designs"><img src="image.png" alt="A selection of college event poster designs" width="1526" height="1079" loading="lazy"><span>Posters <span aria-hidden="true">↗</span></span></a>
+          <figcaption>Posters for college festivals and cultural events.</figcaption>
+        </figure>
+        <figure>
+          <a href="image4.png" aria-label="View full-size presentation design"><img src="image4.png" alt="A presentation design sample" width="1027" height="573" loading="lazy"><span>Presentations <span aria-hidden="true">↗</span></span></a>
+          <figcaption>Slide designs for hackathons and team projects.</figcaption>
+        </figure>
       </div>
     </section>
   </main>

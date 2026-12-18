@@ -60,21 +60,81 @@ for (const video of videos) {
   });
 }
 
-const scene = document.querySelector('[data-tilt]');
-const tiltEnabled = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+const terrain = document.querySelector('.terrain');
+const terrainContext = terrain.getContext('2d');
 
-function resetTilt() {
-  scene.style.removeProperty('--tilt-x');
-  scene.style.removeProperty('--tilt-y');
+if (terrainContext) {
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const divisions = 30;
+  const rowLength = divisions + 1;
+  const points = [];
+
+  for (let row = 0; row <= divisions; row++) {
+    for (let column = 0; column <= divisions; column++) {
+      const x = column / divisions * 2 - 1;
+      const z = row / divisions * 2 - 1;
+      const ridge = .83 * Math.exp(-9 * ((x + .36) ** 2 + (z + .12) ** 2));
+      const peak = .59 * Math.exp(-11 * ((x - .43) ** 2 + (z - .36) ** 2));
+      const relief = .08 * Math.sin(x * 13 + z * 4) * Math.cos(z * 10);
+      points.push({ x, y: ridge + peak + relief, z });
+    }
+  }
+
+  let frame = 0;
+
+  function drawTerrain() {
+    frame = 0;
+    const bounds = terrain.getBoundingClientRect();
+    if (bounds.bottom <= 0 || bounds.top >= innerHeight) return;
+
+    const position = reducedMotion.matches ? .5 : (innerHeight - bounds.top) / (innerHeight + bounds.height);
+    const angle = -.55 + position * .75;
+    const sine = Math.sin(angle);
+    const cosine = Math.cos(angle);
+    const { width, height } = terrain;
+    const scale = Math.min(width * .29, height * .58);
+    const projected = points.map(({ x, y, z }) => {
+      const depth = z * cosine - x * sine;
+      const perspective = 3 / (3.6 - depth * .54);
+      return [
+        width / 2 + (x * cosine + z * sine) * scale * perspective,
+        height * .59 + (depth * .53 - y) * scale * perspective,
+      ];
+    });
+
+    terrainContext.clearRect(0, 0, width, height);
+    terrainContext.beginPath();
+    for (let row = 0; row <= divisions; row++) {
+      for (let column = 0; column <= divisions; column++) {
+        const index = row * rowLength + column;
+        const [x, y] = projected[index];
+        if (column < divisions) {
+          terrainContext.moveTo(x, y);
+          terrainContext.lineTo(...projected[index + 1]);
+        }
+        if (row < divisions) {
+          terrainContext.moveTo(x, y);
+          terrainContext.lineTo(...projected[index + rowLength]);
+        }
+      }
+    }
+
+    const ink = terrainContext.createLinearGradient(0, 0, width, height);
+    ink.addColorStop(0, '#6b6fe3');
+    ink.addColorStop(.54, '#c6b6ff');
+    ink.addColorStop(1, '#78cbd7');
+    terrainContext.strokeStyle = ink;
+    terrainContext.lineWidth = 1;
+    terrainContext.stroke();
+  }
+
+  function scheduleTerrainDraw() {
+    if (!frame) frame = requestAnimationFrame(drawTerrain);
+  }
+
+  terrain.hidden = false;
+  addEventListener('scroll', scheduleTerrainDraw, { passive: true });
+  addEventListener('resize', scheduleTerrainDraw);
+  reducedMotion.addEventListener('change', scheduleTerrainDraw);
+  scheduleTerrainDraw();
 }
-
-scene.addEventListener('pointermove', (event) => {
-  if (!tiltEnabled.matches || event.pointerType !== 'mouse') return;
-  const bounds = scene.getBoundingClientRect();
-  const horizontal = (event.clientX - bounds.left) / bounds.width - 0.5;
-  const vertical = (event.clientY - bounds.top) / bounds.height - 0.5;
-  scene.style.setProperty('--tilt-x', `${-vertical * 10}deg`);
-  scene.style.setProperty('--tilt-y', `${horizontal * 12}deg`);
-});
-scene.addEventListener('pointerleave', resetTilt);
-tiltEnabled.addEventListener('change', resetTilt);
